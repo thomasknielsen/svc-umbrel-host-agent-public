@@ -15,9 +15,9 @@ configuration in this file.
 | Agent image index | verified | Docker Registry v2 resolved `portainer/agent:2.45.1` to the committed digest with `linux/amd64` and `linux/arm64` images |
 | Live Docker socket/root path | verified privately | Required socket and Docker volume paths were confirmed without publishing host details |
 | Live direct Compose deployment | verified privately | Agent backend was recreated on `2.45.1`; private runtime details are retained outside this public package |
-| Fresh install | pending | No Umbrel mutation was authorized during repository bootstrap |
-| Stop/start and reinstall | pending | Run after reviewed deployment |
-| Umbrel reboot | pending | Run after reviewed deployment |
+| Fresh install | passed 2026-10-05 | Installed through the Community App Store; Portainer connected |
+| Stop/start and reinstall | passed 2026-10-05 | Portainer reconnected after each |
+| Umbrel reboot | passed 2026-10-05 | App started automatically and Portainer reconnected |
 | umbrelOS upgrade survival | pending | Run at the next suitable upgrade window |
 
 ## 1. Read-only pre-install validation
